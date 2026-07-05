@@ -1,0 +1,66 @@
+/*---- War Thunder Theme ----*/
+
+body {
+    background-image: url('../img/warthunder-bg.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.game-content {
+    background-color: rgba(0, 0, 0, 0.65);
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 3rem 2rem;
+    border-radius: 8px;
+}
+
+.game-content h1 {
+    font-size: 4rem;
+    color: #8a9a5b;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.8);
+    letter-spacing: 0.1em;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.game-description{
+    margin-bottom: 3rem;
+}
+
+.game-description h2 {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+    color: #8a9a5b;
+}
+
+.game-description p {
+    font-size: 1rem;
+    line-height: 1.8;
+    color: #cccccc;
+}
+
+.game-trailer h2 {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+    color: #8a9a5b;
+}
+
+.video-container {
+    position: relative;
+    padding-bottom: 56%;
+    height: 0;
+    overflow: hidden;
+}
+
+.video-container iframe{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+
+

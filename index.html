@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A personal gaming showcase featuring Fallout 76, War Thunder, Oxygen Not Included and Stalker 2">
+    <title>Game Showcase</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Menu de Navigacao -->
+     <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="fallout76.html">Fallout 76</a></li>
+            <li><a href="warthunder.html">War Thunder</a></li>
+            <li><a href="oxygennotincluded.html">Oxygen Not Included</a></li>
+            <li><a href="stalker2.html">S.T.A.L.K.E.R 2</a></li>
+        </ul>
+        <button id="theme-toggle">Light Mode</button>
+     </nav>
+
+     <main>
+        <section id="games">
+            <h1>My Favorite Games</h1>
+
+            <div class="game-grid">
+                <div class="game-card" id="card-fallout">
+                    <a href="fallout76.html"><img src="img/fallout76.jpg" alt="Fallout 76 cover art"></a>
+                    <h2>Fallout 76</h2>
+                </div>
+
+                <div class="game-card" id="card-warthunder">
+                    <a href="warthunder.html"><img src="img/warthunder.jpg" alt="War Thunder cover art"></a>
+                <h2>War Thunder</h2>
+            </div>
+
+            <div class="game-card" id="card-oxygen">
+                <a href="oxygennotincluded.html"><img src="img/oxygennotincluded.jpg" alt="Oxygen Not Included cover art"></a>
+                <h2>Oxygen Not Included</h2>
+            </div>
+
+            <div class="game-card" id="card-stalker">
+                <a href="stalker2.html"><img src="img/stalker.jpg" alt="S.T.A.L.K.E.R 2 cover art"></a>
+                <h2>S.T.A.L.K.E.R 2</h2>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formulario de contato -->
+
+     <section id="contact">
+        <h2>Get In Touch</h2>
+        <form id="contact-form">
+            <label for="name">Name:</label>
+            <input type="text" name="name" id="name" placeholder="Your name">
+
+            <label for="email">Email:</label>
+            <input type="email" name="email" id="email" placeholder="Your email">
+
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" placeholder="Send a list of your 4 favorite games."></textarea>
+
+            <button type="submit">Send</button>
+        </form>
+     </section>
+
+     
+
+     </main>
+
+    
+    <script src="js/main.js"></script>
+</body>
+</html>
